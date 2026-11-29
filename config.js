@@ -1,12 +1,5 @@
-/*
-  PUBLIC FRONT-END CONFIGURATION
-  ------------------------------
-  These values are visible to every website visitor. That is expected.
-  Use ONLY the Supabase publishable key here. NEVER put a Supabase secret/service_role key here.
-  The ownerUserId is an identifier; authorization is enforced by Supabase RLS policies in supabase/schema.sql.
-*/
 window.PORTFOLIO_CONFIG = {
-  supabaseUrl: "",
-  supabasePublishableKey: "",
-  ownerUserId: ""
+  supabaseUrl: "https://aeroudit.github.io/project-archive/",
+  supabasePublishableKey: "sb_publishable_PEjIWhBbv8gM1GaNEY4rbw_-ZNx97zv",
+  ownerUserId: "eb1061e6-1528-4915-ab19-6b713bee8949"
 };
